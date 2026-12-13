@@ -114,7 +114,7 @@ html[data-look] .filter.active,html[data-look] .filter.active:hover{background:#
 
 
 /* 11-14 About：媒体艺术家栏放头像 */
-.about-id{display:flex;flex-direction:column;gap:22px}.about-avatar{display:block;width:min(100%,220px);height:auto;border-radius:6px;filter:grayscale(1)}
+.about-id{display:flex;flex-direction:column;gap:22px}.about-avatar{display:block;width:min(100%,220px);height:auto;border-radius:6px}
 @media(max-width:760px){.about-avatar{width:160px}}
 .about-me{margin:0;display:flex;flex-direction:column;gap:10px}.about-me figcaption{font:400 14px/1.4 FusionPixel,sans-serif;color:#383934;letter-spacing:.04em}
 /* 11-14 About 合成一大张：左头像+名字，右两段介绍 */
