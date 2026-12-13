@@ -104,7 +104,9 @@
     scene.style.setProperty('--off', `${OFF * pitch}px`);
     const tabX = (mobile ? 1 : 3) * pitch, tabY = (mobile ? 1 : 2) * pitch;   // 11-11: wider step so its two rounded corners don't pinch into a sharp sliver
     // The stepped lower edge and a strip of black wall stay inside the first screen.
-    const heroHeight = Math.max(8, Math.floor((innerHeight - (board.getBoundingClientRect().top + scrollY) - tabY - 1.5 * pitch) / pitch)) * pitch;
+    // 12-13 ZH: in a tall, narrow window the first plate ran far too long; it is now at most 1.5 times as tall as it is wide.
+    const heroRoom = innerHeight - (board.getBoundingClientRect().top + scrollY) - tabY - 1.5 * pitch;
+    const heroHeight = Math.max(8, Math.floor(Math.min(heroRoom, boardWidth * 1.5) / pitch)) * pitch;
     scene.style.setProperty('--hero-height', `${heroHeight}px`);
     // Use the available CSS space after zoom: compact boards get fewer rows of dots.
     const shortEdge = Math.min(boardWidth, heroHeight);
