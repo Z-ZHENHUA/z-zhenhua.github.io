@@ -69,11 +69,13 @@
     const left=(r,y)=>{const x=r.x+inset;clip(x,y);return [x-R+1,y];};
     const right=(r,y)=>{const x=r.x+r.w-inset;clip(x,y);return [x+R-1,y];};
     const wire=(pts,a,b)=>({pts,flare:[a,b]});
-    // 12-13 ZH: AI Creative Lab (A) now sits above Recent Work (C): hero -> A -> C -> label -> cards -> contact.
+    // 12-13 ZH: AI Creative Lab (A) now sits above Recent Work (C), shifted right so the two cards stagger
+    // (Lab right, Recent Work left, like the old Lab sheet). One hero wire clips onto each card: Lab from
+    // the top, Recent Work past Lab's left edge; Lab sends a wire past Recent Work's right edge to the third artwork.
     if (mobile) return {clips, traces:[
-      // 11-14 ZH: only one wire clips onto the first card; the second bends out past its right edge and back, like the wide layout.
-      wire([[11*p,H],top(A,11*p)],F,0), wire([[16*p,H],[16*p,H+.8*p],[23*p,H+2.2*p],[23*p,end(C)+.6*p],[16*p,end(C)+2*p],[16*p,L.y]],F,F),
-      wire([bottom(A,8*p),top(C,8*p)],0,0),
+      wire([[14*p,H],top(A,14*p)],F,0),
+      wire([[6*p,H],[6*p,H+.8*p],[1.5*p,H+2.2*p],[1.5*p,end(A)+.4*p],[5*p,end(A)+1.6*p],top(C,5*p)],F,0),
+      wire([bottom(C,16*p),[16*p,L.y]],0,F),
       wire([[13*p,end(L)],top(c1,13*p)],F,0),
       wire([bottom(c1,8*p),[8*p,end(c1)+.4*p],[10.2*p,end(c1)+2.6*p],top(c2,10.2*p)],0,0),
       wire([bottom(c2,16*p),[16*p,end(c2)+.4*p],[13.8*p,end(c2)+2.6*p],top(c3,13.8*p)],0,0),
@@ -81,13 +83,13 @@
       nodes:[{x:14*p,y:(end(c3)+K.y)/2}]};
     const X=n=>(n+OFF)*p, neck=c1.y+c1.h*.42, side=X(56);
     return {clips, traces:[
-      wire([[X(20),H],top(A,X(20))],F,0),
-      wire([[X(46),H],[X(46),H+1.5*p],[X(53),H+1.5*p],[side,H+4.5*p],top(c3,side)],F,0),
-      wire([bottom(A,X(30)),top(C,X(30))],0,0),
+      wire([[X(40),H],top(A,X(40))],F,0),
+      wire([[X(10),H],top(C,X(10))],F,0),
+      wire([bottom(A,X(56)),[side,end(A)+p],[side,c3.y-p],top(c3,side)],0,0),
       wire([bottom(C,X(12)),[X(12),L.y]],0,F), wire([[X(10),end(L)],top(c1,X(10))],F,0),
       wire([right(c1,neck),left(c2,neck)],0,0), wire([right(c2,neck),left(c3,neck)],0,0),
       wire([bottom(c1,X(10)),[X(10),K.y]],0,F), wire([bottom(c3,X(52)),[X(52),K.y]],0,F)],
-      nodes:[{x:side,y:(A.y+end(C))/2},{x:X(10),y:(end(c1)+K.y)/2}]};
+      nodes:[{x:side,y:(end(C)+c3.y)/2},{x:X(10),y:(end(c1)+K.y)/2}]};
   }
 
   function layout() {
