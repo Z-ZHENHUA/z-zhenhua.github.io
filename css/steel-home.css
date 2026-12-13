@@ -438,7 +438,7 @@ html .steel-content .recent-image:focus-visible .recent-icon{opacity:1}
 @media(prefers-reduced-motion:reduce){html .steel-content .recent-image .recent-photo,html .steel-content .recent-image .recent-icon{transition:none}}
 
 /* One pixel typeface for the whole site. The ZH wordmark keeps Doto as the logo. Re-subset when new characters appear. */
-@font-face{font-family:SitePixel;src:url('../assets/fonts/FusionPixel-site.woff?v=20261213') format('woff');font-display:swap}
+@font-face{font-family:SitePixel;src:url('../assets/fonts/FusionPixel-site.woff?v=20261213b') format('woff');font-display:swap}
 html body,html body *:not(.logo-text):not(.etched-wordmark):not(.mark):not(.footer-wordmark):not(.foot-mark){font-family:SitePixel,monospace!important;-webkit-font-smoothing:none;font-synthesis:none}
 html body .work-text p,html body .ms-facts,html body .site-contact dl{letter-spacing:.01em}
 /* 11-11 ZH: denser holes (80 columns); Recent Work / Artworks / Lab / contact kept to the middle, --off in from each side. */

@@ -120,8 +120,8 @@
       'AI Creative Lab list',
     '旧衣改造 AI Agent | 个人项目 | 2026':
       'AI agent for upcycling old clothes | Personal project | 2026',
-    '旧衣改造 AI Agent。拍几件旧衣服，AI 看懂面料、颜色和能用的部分，给出推荐方案，可以用自然语言多轮修改，再出 1:1 纸样、在衣服照片上标出裁切线，一步步教你缝完。首期做 40×50 cm 布艺挂画。':
-      'An AI agent for upcycling old clothes. Photograph a few garments and the AI reads their fabric, colour and usable areas, proposes designs you can refine over several rounds in plain language, then produces 1:1 patterns, marks cutting lines on the photos and walks you through sewing it step by step. The first release makes 40 × 50 cm fabric wall hangings.',
+    '布哩是一套旧衣改造 AI Agent，把舍不得扔的旧衣服，裁成挂在墙上的画。':
+      'Ply is an AI agent that turns clothes you can’t let go of into framed textile art.',
     '布哩 Ply 应用界面':
       'Ply app screens',
     '布哩 Ply 应用界面：首页、方案与纸样':
