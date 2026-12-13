@@ -1,7 +1,7 @@
 (() => {
   const scene = document.querySelector('.steel-scene');
   const board = document.querySelector('.steel-board');
-  const paper = document.querySelector('.paper');
+  const paper = document.querySelector('#paper');
   const content = document.querySelector('.steel-content');
   const header = document.querySelector('.site-header');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -69,23 +69,25 @@
     const left=(r,y)=>{const x=r.x+inset;clip(x,y);return [x-R+1,y];};
     const right=(r,y)=>{const x=r.x+r.w-inset;clip(x,y);return [x+R-1,y];};
     const wire=(pts,a,b)=>({pts,flare:[a,b]});
+    // 12-13 ZH: AI Creative Lab (A) now sits above Recent Work (C): hero -> A -> C -> label -> cards -> contact.
     if (mobile) return {clips, traces:[
-      // 11-14 ZH: only one wire clips onto the Recent Work card; the second bends out past its right edge and back, like the wide layout.
-      wire([[11*p,H],top(C,11*p)],F,0), wire([[16*p,H],[16*p,H+.8*p],[23*p,H+2.2*p],[23*p,end(C)+.6*p],[16*p,end(C)+2*p],[16*p,L.y]],F,F),
+      // 11-14 ZH: only one wire clips onto the first card; the second bends out past its right edge and back, like the wide layout.
+      wire([[11*p,H],top(A,11*p)],F,0), wire([[16*p,H],[16*p,H+.8*p],[23*p,H+2.2*p],[23*p,end(C)+.6*p],[16*p,end(C)+2*p],[16*p,L.y]],F,F),
+      wire([bottom(A,8*p),top(C,8*p)],0,0),
       wire([[13*p,end(L)],top(c1,13*p)],F,0),
       wire([bottom(c1,8*p),[8*p,end(c1)+.4*p],[10.2*p,end(c1)+2.6*p],top(c2,10.2*p)],0,0),
       wire([bottom(c2,16*p),[16*p,end(c2)+.4*p],[13.8*p,end(c2)+2.6*p],top(c3,13.8*p)],0,0),
-      wire([bottom(c3,14*p),top(A,14*p)],0,0), wire([bottom(A,14*p),[14*p,K.y]],0,F)],
-      nodes:[{x:14*p,y:(end(c3)+A.y)/2}]};
+      wire([bottom(c3,14*p),[14*p,K.y]],0,F)],
+      nodes:[{x:14*p,y:(end(c3)+K.y)/2}]};
     const X=n=>(n+OFF)*p, neck=c1.y+c1.h*.42, side=X(56);
     return {clips, traces:[
-      wire([[X(20),H],top(C,X(20))],F,0),
+      wire([[X(20),H],top(A,X(20))],F,0),
       wire([[X(46),H],[X(46),H+1.5*p],[X(53),H+1.5*p],[side,H+4.5*p],top(c3,side)],F,0),
+      wire([bottom(A,X(30)),top(C,X(30))],0,0),
       wire([bottom(C,X(12)),[X(12),L.y]],0,F), wire([[X(10),end(L)],top(c1,X(10))],F,0),
       wire([right(c1,neck),left(c2,neck)],0,0), wire([right(c2,neck),left(c3,neck)],0,0),
-      wire([bottom(c2,X(30)),[X(30),end(c2)+p],[X(34),end(c2)+5*p],top(A,X(34))],0,0),
-      wire([bottom(c1,X(10)),[X(10),K.y]],0,F), wire([bottom(A,X(52)),[X(52),K.y]],0,F)],
-      nodes:[{x:side,y:C.y+C.h*.55},{x:X(10),y:(end(c1)+K.y)/2}]};
+      wire([bottom(c1,X(10)),[X(10),K.y]],0,F), wire([bottom(c3,X(52)),[X(52),K.y]],0,F)],
+      nodes:[{x:side,y:(A.y+end(C))/2},{x:X(10),y:(end(c1)+K.y)/2}]};
   }
 
   function layout() {
@@ -138,7 +140,7 @@
     const ventColumns = Array.from({length: ventCount}, (_, i) => (Math.round((columns - 1) * (i + .5) / ventCount) + .5) * pitch);
     plates.push({outline: heroOutline(B.width, hero.h, tabX, tabY), r: plateRadius,
       vents: ventColumns.flatMap(x => [{x, y:pitch*.5, r:rowVent}, {x, y:hero.h+tabY-pitch*.5, r:rowVent}])});
-    const recent = box(paper), lab = box(document.querySelector('.paper-lab-sheet'));
+    const recent = box(paper), lab = box(document.querySelector('#lab-paper'));
     const cardBoxes = [...document.querySelectorAll('.art-row .paper')].map(box);
     const label = box(document.querySelector('.plate-label'));
     const labelOutline = rectangle(label.w, label.h);

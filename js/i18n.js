@@ -103,6 +103,37 @@
       'Work has been shown at Ars Electronica Festival in Linz, the Asia International Mapping Competition, the twin towers of the Gate of Science in Zhangjiang, Shanghai, the “Chongqing Night” International Light and Culture Tourism Season, Migratory Birds 300 at the Aranya Theatre Festival, Beijing Shangshang International Art Museum, Xi’an Silk Road International Culture and Art Center and Fangsuo Commune Xi’an.',
     '把 AI 的能力带进真实的创作工作流，通过制作原型、评估模型、沉淀可复用的流程与工具，寻求将智能这一能源转化为创造力的最好方式。':
       'Brings AI into real creative workflows: building prototypes, evaluating models, and turning what works into reusable processes and tools, in search of the best way to turn intelligence, as a source of energy, into creativity.',
+    // 12-13 lab: Ply, About builder intro (from AI product portfolio p.2)
+    '长期从事 AI 艺术创作与创意应用开发，深度使用各类 AI 工具，关注 AI 在用户体验与美学表达中的潜力。':
+      'I work across AI art and creative application development, using AI tools deeply and focusing on what AI brings to user experience and aesthetic expression.',
+    '已从 0 到 1 设计并开发 Agent 产品、AI 互动游戏、AIGC 内容生产工作流与文旅语音智能体，落地于国际科技艺术节、城市地标与文旅景区，部分现为常设。希望做出真正好用的 AI Native 产品，让更多人轻松参与创作与表达，也让 AI 自然地走进日常生活。':
+      'From zero to one, I have designed and built an agent product, an AI interactive game, an AIGC content workflow and a voice agent for cultural tourism, shown at an international media art festival, a city landmark and a historic water town, some now running permanently. I want to build genuinely useful AI-native products that let more people create and express themselves, and bring AI naturally into everyday life.',
+    '布哩 Ply':
+      'Ply',
+    '布哩':
+      'Ply',
+    '查看项目 →':
+      'View project →',
+    '← 返回 AI 创意实验室':
+      '← Back to AI Creative Lab',
+    'AI 创意实验室列表':
+      'AI Creative Lab list',
+    '旧衣改造 AI Agent | 个人项目 | 2026':
+      'AI agent for upcycling old clothes | Personal project | 2026',
+    '旧衣改造 AI Agent。拍几件旧衣服，AI 看懂面料、颜色和能用的部分，给出推荐方案，可以用自然语言多轮修改，再出 1:1 纸样、在衣服照片上标出裁切线，一步步教你缝完。首期做 40×50 cm 布艺挂画。':
+      'An AI agent for upcycling old clothes. Photograph a few garments and the AI reads their fabric, colour and usable areas, proposes designs you can refine over several rounds in plain language, then produces 1:1 patterns, marks cutting lines on the photos and walks you through sewing it step by step. The first release makes 40 × 50 cm fabric wall hangings.',
+    '布哩 Ply 应用界面':
+      'Ply app screens',
+    '布哩 Ply 应用界面：首页、方案与纸样':
+      'Ply app screens: home, designs and patterns',
+    '一次给出三套圣诞主题方案，并用对话连续两轮修改':
+      'Three Christmas designs at once, then two rounds of edits in conversation',
+    '1:1 纸样、在衣服照片上标出的裁切区和分步制作指导':
+      '1:1 patterns, cutting areas marked on a garment photo, and step-by-step making guide',
+    '拍照放入旧衣服，或从我的衣橱里选':
+      'Add old clothes by photo, or pick from My Wardrobe',
+    '四件旧衣改成的圣诞礼盒挂画，以及可选的改造品类':
+      'A Christmas gift-box wall hanging made from four old garments, and the categories to choose from',
     // page titles
     '媒体艺术家｜创意 AI Builder': 'Media Artist | Creative AI Builder',
     // aria labels

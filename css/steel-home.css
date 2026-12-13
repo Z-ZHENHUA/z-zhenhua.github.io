@@ -266,8 +266,8 @@ body{background:#0a0a0a;color:#eee}
 .steel-content .hero{margin:0 0 calc(9 * var(--p))}
 .steel-content .paper{position:relative;box-sizing:border-box;margin:0;background:transparent!important;box-shadow:none!important;overflow:visible;border-radius:0;transform:none}
 .steel-content .paper-inner{box-sizing:border-box;width:100%;margin:0;position:relative;z-index:1}
-.steel-content #paper{width:calc(52 * var(--p));margin-bottom:calc(4 * var(--p))}
-.steel-content #paper .paper-inner{padding:calc(var(--frame) + 28px);padding-bottom:calc(var(--frame) + 1.2 * var(--p) + 28px)}
+.steel-content :is(#paper,#lab-paper){width:calc(52 * var(--p));margin-bottom:calc(4 * var(--p))}
+.steel-content :is(#paper,#lab-paper) .paper-inner{padding:calc(var(--frame) + 28px);padding-bottom:calc(var(--frame) + 1.2 * var(--p) + 28px)}
 .steel-content .recent-layout{grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:clamp(24px,3vw,44px);align-items:center}
 .steel-content .recent-image{aspect-ratio:4/3;border-radius:5px}
 .steel-content .plate-label{box-sizing:border-box;width:calc(24 * var(--p));margin-bottom:calc(3 * var(--p));padding:calc(1.2 * var(--p)) calc(1.4 * var(--p));position:relative;z-index:1}
@@ -287,8 +287,8 @@ body{background:#0a0a0a;color:#eee}
 .steel-content .contact{margin:0;padding:calc(4 * var(--p)) 0 calc(2 * var(--p))}
 @media(max-width:650px){
  .steel-content .hero{margin-bottom:calc(6 * var(--p))}
- .steel-content #paper{width:calc(22 * var(--p));margin-bottom:calc(3 * var(--p))}
- .steel-content #paper .paper-inner{padding:calc(var(--frame) + 20px);padding-bottom:calc(var(--frame) + .8 * var(--p) + 20px)}
+ .steel-content :is(#paper,#lab-paper){width:calc(22 * var(--p));margin-bottom:calc(3 * var(--p))}
+ .steel-content :is(#paper,#lab-paper) .paper-inner{padding:calc(var(--frame) + 20px);padding-bottom:calc(var(--frame) + .8 * var(--p) + 20px)}
  .steel-content .recent-layout{grid-template-columns:1fr;gap:20px}
  .steel-content .plate-label{width:calc(16 * var(--p));margin:0 0 calc(2.5 * var(--p)) calc(8 * var(--p));padding:calc(1.2 * var(--p)) calc(1.4 * var(--p))}
  .art-row{grid-template-columns:calc(20 * var(--p));row-gap:calc(3 * var(--p));margin-bottom:calc(5 * var(--p))}
@@ -316,20 +316,20 @@ body{background:#0a0a0a;color:#eee}
 .steel-content .paper-more{color:#f2f0ea}
 .steel-content .paper-card-image,.steel-content .recent-image{background:#191a1b}
 .steel-content .paper-card-image .paper-card-graphic{filter:invert(1)}
-.steel-content #paper .recent-description{padding-top:calc(2 * var(--p) + 24px)}
+.steel-content :is(#paper,#lab-paper) .recent-description{padding-top:calc(2 * var(--p) + 24px)}
 .steel-content .plate-label .paper-heading h2,.steel-content .plate-label .paper-heading>a{color:#0e100f}
-@media(max-width:650px){.steel-content #paper .recent-description{padding-top:0}}
+@media(max-width:650px){.steel-content :is(#paper,#lab-paper) .recent-description{padding-top:0}}
 /* Preserve the first-screen perforations in the flat fallback. */
 .webgl-fallback .steel-content .hero{background:radial-gradient(circle at center,#0b0c0d 0 11.5%,transparent 12%) 0 0/var(--hero-pitch,var(--p)) var(--hero-pitch,var(--p)),#8d8d8b!important}
 
 /* White work screens, plain rounded cutouts, one joined Artworks plate (11-08). */
-.steel-content #paper .paper-inner{padding:calc(var(--frame) + var(--p) + 28px) calc(var(--frame) + 28px) calc(var(--frame) + .8 * var(--p) + 28px)}
-.steel-content #paper .recent-description{padding-top:0}
-.steel-content #paper .paper-heading h2,.steel-content #paper .recent-description h3,.steel-content .paper-card strong{color:#1d1f1d}
-.steel-content #paper .recent-description p{color:#383934}
-.steel-content #paper .recent-meta,.steel-content .paper-card-meta{color:#666760}
-.steel-content #paper .paper-tag,.steel-content .paper-card .paper-tag{border-color:#c8c8bf;color:#42443f}
-.steel-content #paper .paper-more{color:#292b27}
+.steel-content :is(#paper,#lab-paper) .paper-inner{padding:calc(var(--frame) + var(--p) + 28px) calc(var(--frame) + 28px) calc(var(--frame) + .8 * var(--p) + 28px)}
+.steel-content :is(#paper,#lab-paper) .recent-description{padding-top:0}
+.steel-content :is(#paper,#lab-paper) .paper-heading h2,.steel-content :is(#paper,#lab-paper) .recent-description h3,.steel-content .paper-card strong{color:#1d1f1d}
+.steel-content :is(#paper,#lab-paper) .recent-description p{color:#383934}
+.steel-content :is(#paper,#lab-paper) .recent-meta,.steel-content .paper-card-meta{color:#666760}
+.steel-content :is(#paper,#lab-paper) .paper-tag,.steel-content .paper-card .paper-tag{border-color:#c8c8bf;color:#42443f}
+.steel-content :is(#paper,#lab-paper) .paper-more{color:#292b27}
 .steel-content .paper-card-image,.steel-content .recent-image{background:#e1e0da}
 .steel-content .paper-card-image .paper-card-graphic{filter:none}
 .steel-content .paper-lab-sheet .paper-inner{padding:calc(var(--frame) + .8 * var(--p) + 28px) calc(var(--frame) + 28px) calc(var(--frame) + var(--p) + 28px)}
@@ -339,7 +339,7 @@ body{background:#0a0a0a;color:#eee}
 .art-row .paper:nth-child(2){position:relative;top:calc(1.6 * var(--p))}
 .steel-content .art-row .paper-inner{padding:26px}
 @media(max-width:650px){
- .steel-content #paper .paper-inner{padding:calc(var(--frame) + .8 * var(--p) + 20px) calc(var(--frame) + 20px) calc(var(--frame) + .6 * var(--p) + 20px)}
+ .steel-content :is(#paper,#lab-paper) .paper-inner{padding:calc(var(--frame) + .8 * var(--p) + 20px) calc(var(--frame) + 20px) calc(var(--frame) + .6 * var(--p) + 20px)}
  .steel-content .paper-lab-sheet .paper-inner{padding:calc(var(--frame) + .6 * var(--p) + 20px) calc(var(--frame) + 20px) calc(var(--frame) + .8 * var(--p) + 20px)}
  .steel-content .plate-label{width:calc(16 * var(--p));margin:0;padding:calc(1.2 * var(--p)) calc(1.4 * var(--p))}
  .art-row{grid-template-columns:calc(20 * var(--p));row-gap:calc(.8 * var(--p));margin-bottom:calc(5.5 * var(--p))}
@@ -350,7 +350,7 @@ body{background:#0a0a0a;color:#eee}
 @media(max-width:650px){.steel-content .art-row .paper{width:calc(20 * var(--p))}}
 
 /* White card stock hung from the wires; the name plate stays steel (11-08). */
-.steel-content #paper .paper-inner{padding:calc(var(--p) + 34px) 38px calc(.8 * var(--p) + 38px)}
+.steel-content :is(#paper,#lab-paper) .paper-inner{padding:calc(var(--p) + 34px) 38px calc(.8 * var(--p) + 38px)}
 .steel-content .plate-label{width:calc(24 * var(--p));margin-bottom:calc(3 * var(--p))}
 .art-row{padding:0;column-gap:var(--p);margin-bottom:calc(6 * var(--p))}
 .art-row .paper:nth-child(2){position:static;top:auto}
@@ -362,7 +362,7 @@ body{background:#0a0a0a;color:#eee}
 .steel-content .paper-lab img{filter:none}
 .webgl-fallback .steel-content .paper{background:#f4f2ec!important;border-radius:14px}
 @media(max-width:650px){
- .steel-content #paper .paper-inner{padding:calc(.8 * var(--p) + 28px) 26px calc(.6 * var(--p) + 30px)}
+ .steel-content :is(#paper,#lab-paper) .paper-inner{padding:calc(.8 * var(--p) + 28px) 26px calc(.6 * var(--p) + 30px)}
  .steel-content .plate-label{width:calc(16 * var(--p));margin:0 0 calc(2.5 * var(--p)) calc(8 * var(--p))}
  .art-row{row-gap:calc(3 * var(--p));margin-bottom:calc(5 * var(--p))}
  .art-row .paper:nth-child(2){margin-left:calc(4 * var(--p))!important}
@@ -390,14 +390,14 @@ html[data-look]{background:#e3e4e5}
 
 /* Recent Work: heading on the wall, large image, icon above the work's details. */
 .steel-content .recent-label{position:static;margin:0 0 22px;padding:0;display:block}
-.steel-content #paper .recent-label h2{margin:0;color:#1d1f1d}
+.steel-content :is(#paper,#lab-paper) .recent-label h2{margin:0;color:#1d1f1d}
 .steel-content .recent-layout{grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);align-items:stretch;gap:clamp(24px,3vw,44px)}
 .steel-content .recent-description{display:flex;flex-direction:column;justify-content:space-between;gap:24px}
 .recent-icon{display:block;width:min(100%,170px);height:auto;margin:0}
 .steel-content .recent-info h3{margin:0 0 12px}
 @media(max-width:650px){
  .steel-content .recent-label{margin-bottom:16px}
- .steel-content #paper .recent-label h2{font-size:22px}
+ .steel-content :is(#paper,#lab-paper) .recent-label h2{font-size:22px}
  .steel-content .recent-layout{grid-template-columns:1fr;gap:20px}
  .recent-icon{width:96px}
 }
@@ -416,8 +416,8 @@ html .steel-content .paper-card-image.fit-width .paper-card-graphic,html .steel-
  .steel-content .recent-layout{grid-template-columns:minmax(0,1fr);gap:20px}
  .steel-content .recent-description{grid-column:1}
  .recent-icon{width:110px}
- .steel-content #paper .recent-label h2{font-size:24px}
- .steel-content #paper .paper-inner{padding:calc(var(--p) + 24px) 26px calc(.8 * var(--p) + 26px)}
+ .steel-content :is(#paper,#lab-paper) .recent-label h2{font-size:24px}
+ .steel-content :is(#paper,#lab-paper) .paper-inner{padding:calc(var(--p) + 24px) 26px calc(.8 * var(--p) + 26px)}
  .steel-content .art-row .paper-inner{padding:calc(.8 * var(--p) + 16px) 16px 20px}
  .steel-content .paper-lab-sheet .paper-inner{padding:calc(.8 * var(--p) + 24px) 26px calc(var(--p) + 26px)}
  .plate-label .paper-heading h2{font-size:22px}
@@ -438,7 +438,7 @@ html .steel-content .recent-image:focus-visible .recent-icon{opacity:1}
 @media(prefers-reduced-motion:reduce){html .steel-content .recent-image .recent-photo,html .steel-content .recent-image .recent-icon{transition:none}}
 
 /* One pixel typeface for the whole site. The ZH wordmark keeps Doto as the logo. Re-subset when new characters appear. */
-@font-face{font-family:SitePixel;src:url('../assets/fonts/FusionPixel-site.woff2?v=20261114o') format('woff2');font-display:swap}
+@font-face{font-family:SitePixel;src:url('../assets/fonts/FusionPixel-site.woff?v=20261213') format('woff');font-display:swap}
 html body,html body *:not(.logo-text):not(.etched-wordmark):not(.mark):not(.footer-wordmark):not(.foot-mark){font-family:SitePixel,monospace!important;-webkit-font-smoothing:none;font-synthesis:none}
 html body .work-text p,html body .ms-facts,html body .site-contact dl{letter-spacing:.01em}
 /* 11-11 ZH: denser holes (80 columns); Recent Work / Artworks / Lab / contact kept to the middle, --off in from each side. */
@@ -447,7 +447,7 @@ html body .work-text p,html body .ms-facts,html body .site-contact dl{letter-spa
 .steel-content .contact{margin-left:calc(-1 * var(--off,0px));margin-right:calc(-1 * var(--off,0px))}
 html body .steel-content .contact-inner{width:calc(100% - 4 * var(--p));margin-left:auto;margin-right:auto}
 /* Recent Work card: same content, the white card hugs it more closely. */
-html body .steel-content #paper .paper-inner{padding:calc(var(--p) + 8px) 22px calc(.8 * var(--p) + 10px)}
+html body .steel-content :is(#paper,#lab-paper) .paper-inner{padding:calc(var(--p) + 8px) 22px calc(.8 * var(--p) + 10px)}
 /* 11-14 蚀刻效果减弱（首页联系方式、栏目铭牌） */
 .contact-information h2,.contact-details,.contact-codes>div>span:not(.qr),.plate-label .paper-heading h2,.plate-label .paper-heading>a{text-shadow:0 1px 0 rgba(238,233,220,.22)!important}
 
@@ -465,3 +465,8 @@ html.home-ready .home-loader{opacity:0;visibility:hidden;pointer-events:none}
 @keyframes home-loader-pulse{0%,100%{opacity:.35;transform:scale(.96)}50%{opacity:1;transform:scale(1)}}
 @keyframes home-loader-run{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
 @media(prefers-reduced-motion:reduce){.home-loader-mark,.home-loader-bar i{animation:none}}
+/* 12-13 ZH: AI Creative Lab moved above Recent Work, same card as Recent Work; its heading carries the link to the Lab page. */
+.steel-content .lab-label{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.steel-content .lab-label>a{color:#292b27;font:400 14px/1.5 Inter,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;text-decoration:none}
+.steel-content .lab-label>a:hover,.steel-content .lab-label>a:focus-visible{color:#111;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:650px){.steel-content .lab-label>a{font-size:12px}}

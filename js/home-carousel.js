@@ -107,8 +107,8 @@
     }, {once: true});
   }
 
-  const recent = document.querySelector('.recent-image.home-card');
-  if (recent) tint(recent);
+  const recent = document.querySelector('#paper .recent-image.home-card');
+  document.querySelectorAll('.recent-image.home-card').forEach(tint);
 
   // Round clips where the wires land on the cards: the steel board draws them, but the
   // cards now sit above the board, so repeat them on top.
