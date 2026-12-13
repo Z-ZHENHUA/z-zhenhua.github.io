@@ -473,3 +473,5 @@ html.home-ready .home-loader{opacity:0;visibility:hidden;pointer-events:none}
 /* 12-13 ZH: Lab and Recent Work must not stack in one column. Lab card sits to the right (like the old Lab sheet), Recent Work stays left. */
 @media(min-width:651px){.steel-content #lab-paper{width:calc(46 * var(--p));margin-left:calc(20 * var(--p))}}
 @media(max-width:650px){.steel-content #lab-paper{width:calc(21 * var(--p));margin-left:calc(3 * var(--p))}}
+/* 12-13 ZH: Ply's cover is a light linen collage, not black; no caption sits on it, so drop the dark caption gradient. */
+.steel-content #lab-paper .home-card .window::after{display:none}
