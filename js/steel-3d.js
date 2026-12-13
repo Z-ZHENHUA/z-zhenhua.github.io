@@ -142,19 +142,20 @@
     M.cards.forEach(card=>{
       const shape=outlineInto(new THREE.Shape(),card.outline,card.r);
       card.punches.forEach(c=>{const punch=new THREE.Path();punch.absarc(c.x,-c.y,M.clipOpening+1.3,0,Math.PI*2,true);shape.holes.push(punch);});
-      const paperGeometry=new THREE.ExtrudeGeometry(shape,{depth:.6,bevelEnabled:true,bevelThickness:.7,bevelSize:.7,bevelOffset:-.7,bevelSegments:2,curveSegments:12,steps:1});
-      paperGeometry.translate(0,0,.7);
+      // 12-13 ZH: the card edge read as a grey outline; a wider rounded edge, lit from the upper left, gives the card a little thickness.
+      const paperGeometry=new THREE.ExtrudeGeometry(shape,{depth:1,bevelEnabled:true,bevelThickness:2.2,bevelSize:2.6,bevelOffset:-2.6,bevelSegments:6,curveSegments:12,steps:1});
+      paperGeometry.translate(0,0,2.2);
       const mesh=new THREE.Mesh(paperGeometry,new THREE.ShaderMaterial({
         uniforms:{stock:{value:hex(card.fill)},clips:{value:M.clips.map(c=>new THREE.Vector2(c.x,c.y))},clipRadius:{value:M.clipRadius}},
         vertexShader:'varying vec2 world;varying vec3 surface;void main(){world=vec2(position.x,-position.y);surface=normal;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
         fragmentShader:`uniform vec3 stock;uniform vec2 clips[${M.clips.length}];uniform float clipRadius;varying vec2 world;varying vec3 surface;
           void main(){
-            if(abs(surface.z)<.98){ gl_FragColor=vec4(stock*clamp(.8+.2*(surface.y-surface.x)*.7071,.55,1.),1.); return; }
+            if(abs(surface.z)<.98){ float d=(surface.y-surface.x)*.7071, tilt=1.-abs(surface.z); gl_FragColor=vec4(stock*clamp(d>0.?1.:1.+.34*d*tilt,.6,1.),1.); return; }
             float fine=fract(sin(dot(floor(world),vec2(12.9898,78.233)))*43758.5453)-.5;
             float fibre=fract(sin(dot(floor(world/2.5),vec2(39.346,11.135)))*24634.6345)-.5;
             float seat=0.;
             for(int i=0;i<${M.clips.length};i++) seat=max(seat,1.-smoothstep(clipRadius-.5,clipRadius+4.,distance(world-vec2(1.2,1.6),clips[i])));
-            gl_FragColor=vec4(stock*(1.+fine*.012+fibre*.012)*(1.-.26*seat),1.);
+            gl_FragColor=vec4(stock*.975*(1.+fine*.012+fibre*.012)*(1.-.26*seat),1.);
           }`}));
       root.add(mesh); paperMeshes.push(mesh);
     });
