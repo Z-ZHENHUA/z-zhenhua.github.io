@@ -104,10 +104,10 @@
     '把 AI 的能力带进真实的创作工作流，通过制作原型、评估模型、沉淀可复用的流程与工具，寻求将智能这一能源转化为创造力的最好方式。':
       'Brings AI into real creative workflows: building prototypes, evaluating models, and turning what works into reusable processes and tools, in search of the best way to turn intelligence, as a source of energy, into creativity.',
     // 12-13 lab: Ply, About builder intro (from AI product portfolio p.2)
-    '长期从事 AI 艺术创作与创意应用开发，深度使用各类 AI 工具，关注 AI 在用户体验与美学表达中的潜力。':
-      'I work across AI art and creative application development, using AI tools deeply and focusing on what AI brings to user experience and aesthetic expression.',
-    '已从 0 到 1 设计并开发 Agent 产品、AI 互动游戏、AIGC 内容生产工作流与文旅语音智能体，落地于国际科技艺术节、城市地标与文旅景区，部分现为常设。希望做出真正好用的 AI Native 产品，让更多人轻松参与创作与表达，也让 AI 自然地走进日常生活。':
-      'From zero to one, I have designed and built an agent product, an AI interactive game, an AIGC content workflow and a voice agent for cultural tourism, shown at an international media art festival, a city landmark and a historic water town, some now running permanently. I want to build genuinely useful AI-native products that let more people create and express themselves, and bring AI naturally into everyday life.',
+    '跨界 AI 交互设计与创意应用开发，熟悉多模态能力边界、Agent 编排与 AI Coding，专注将技术能力转化为直觉化的用户体验与美学表达。':
+      'Working across AI interaction design and creative application development, with hands-on experience in multimodal systems, agent workflows and AI-assisted coding, I focus on turning model capabilities into intuitive user experiences and aesthetic expression.',
+    '已从 0 到 1 设计并开发 Agent 产品、AI 互动游戏、AIGC 内容生产工作流与文旅语音智能体，落地于国际科技艺术节、城市地标与文旅景区，部分现为常设。期待用 AI Native 产品打开更多人的创作与表达空间，让前沿智能自然融入每个人的生活体验。':
+      'From zero to one, I have designed and built an agent product, an AI interactive game, an AIGC content workflow and a voice agent for cultural tourism, shown at an international media art festival, a city landmark and a historic water town, some now running permanently. I look forward to building AI-native products that open up new space for creation and expression, letting frontier intelligence blend naturally into everyday life.',
     '布哩 Ply':
       'Ply',
     '布哩':
