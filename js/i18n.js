@@ -114,6 +114,10 @@
       'Ply',
     '查看项目 →':
       'View project →',
+    '在线试玩 →':
+      'Try it online →',
+    '回放版：重放一次真实运行，不连模型，打开就能从头点到尾':
+      'Replay version: plays back one real session, with no live model calls, so you can click through from start to finish.',
     '← 返回 AI 创意实验室':
       '← Back to AI Creative Lab',
     'AI 创意实验室列表':

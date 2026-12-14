@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#34506F">
+  <title>布哩 Ply · 旧衣改造助手（试玩版）</title>
+  <link rel="icon" href="assets/ui/ply-avatar.jpg">
+  <link rel="stylesheet" href="styles.css?v=demo12132316">
+  <!-- 生成纸样 PDF 用 jsPDF，从 CDN 加载，要联网；没加载上时下载按钮会提示 -->
+</head>
+<body>
+  <!-- 电脑宽屏上，手机左边放一段说明；窄屏不显示 -->
+  <aside class="desk" aria-label="说明">
+    <img src="assets/ui/wordmark.png" alt="布哩">
+    <p class="desk__t">旧衣改造助手</p>
+    <p class="desk__p">拍下压箱底的旧衣服，先看它们拼成挂画的样子，满意了打印 1:1 纸样，跟着图一步步做出来。</p>
+    <ol class="desk__ol"><li>选旧衣服</li><li>改成什么</li><li>挑一幅画，说一句就能改</li><li>确认方案</li><li>打印纸样</li><li>跟着做</li></ol>
+  </aside>
+  <!-- 首页布哩视频用：把视频的米色底按通道拉成白，配合正片叠底去掉底色 -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="plylevels" color-interpolation-filters="sRGB">
+    <feComponentTransfer><feFuncR type="linear" slope="1.105"/><feFuncG type="linear" slope="1.145"/><feFuncB type="linear" slope="1.215"/></feComponentTransfer></filter></svg>
+  <div class="shell" id="shell">
+    <!-- 电脑预览用：假的状态栏 + 灵动岛 + Home 条，真手机上隐藏（真机有自己的） -->
+    <div class="sbar" aria-hidden="true">
+      <span class="sbar__t">9:41</span><i class="sbar__island"></i>
+      <span class="sbar__r"><svg viewBox="0 0 18 12" width="18" height="12"><rect x="0" y="8" width="3" height="4" rx=".8"/><rect x="5" y="5.5" width="3" height="6.5" rx=".8"/><rect x="10" y="3" width="3" height="9" rx=".8"/><rect x="15" y="0" width="3" height="12" rx=".8"/></svg><svg viewBox="0 0 16 12" width="16" height="12"><path d="M8 11.2 5.6 8.6a3.4 3.4 0 0 1 4.8 0zM3.4 6.4a6.5 6.5 0 0 1 9.2 0l-1.4 1.5a4.5 4.5 0 0 0-6.4 0zM1 4a9.9 9.9 0 0 1 14 0l-1.4 1.5a7.9 7.9 0 0 0-11.2 0z"/></svg><svg viewBox="0 0 27 13" width="27" height="13"><rect x=".5" y=".5" width="23" height="12" rx="3.5" fill="none" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2"/><rect x="24.8" y="4.3" width="1.6" height="4.4" rx=".8" opacity=".4"/></svg></span>
+    </div>
+    <i class="hbar" aria-hidden="true"></i>
+    <header class="top" id="top"></header>
+    <main class="stage" id="app"></main>
+  </div>
+  <script type="module" src="app.js?v=demo12132316"></script>
+</body>
+</html>
