@@ -130,6 +130,10 @@
       'Ply app screens',
     '布哩 Ply 应用界面：首页、方案与纸样':
       'Ply app screens: home, designs and patterns',
+    '布哩首页与改图界面，四件旧衣和加了红心、冬青叶的礼盒挂画':
+      'Ply’s home and editing screens, four garments and a gift-box hanging with a red heart and a holly leaf',
+    '心形纸样、剪刀、布哩的贴布指导和做好的挂画':
+      'A heart-shaped pattern, scissors, Ply’s appliqué guide and the finished wall hanging',
     '一次给出三套圣诞主题方案，并用对话连续两轮修改':
       'Three Christmas designs at once, then two rounds of edits in conversation',
     '1:1 纸样、在衣服照片上标出的裁切区和分步制作指导':
